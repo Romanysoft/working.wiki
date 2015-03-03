@@ -14,7 +14,7 @@ DebugApp.app/Contents/
 
 **# Developer just need to focus resources in the public directory and the directory Plugins directory plugins section**
 
-1. The **Resources/public ** directory contains basic files.("project.json", "index.html")
+1. The **Resources/public ** directory contains basic files.("Project.json", "index.html")
 1. The **PlugIns/ ** directory contains some plugins,(eg. extendLoader.bundle)
 
 ***
