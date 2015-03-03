@@ -1,4 +1,4 @@
-### QuickStart
+### Get Started
 
 **Mac OS App Structure**
 DebugApp.app/Contents/
