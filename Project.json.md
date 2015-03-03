@@ -2,7 +2,7 @@
 
 App startup configuration of the most important entrance, related to the competence, the mapping function menu, provided a number of tasks such as processing functions.
 
-
+eg.
 ```javascript
 {
     "AppExInfoDescription" : "set App other information",
@@ -41,3 +41,7 @@ App startup configuration of the most important entrance, related to the compete
     },
     "EnableIAP" : false
 }
+```
+
+
+Most developers do not need to know all the internal details, using a common configuration items to deal with it.
