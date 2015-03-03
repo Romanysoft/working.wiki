@@ -10,6 +10,8 @@ DebugApp.app/Contents/
 *   Info.plist
 *   PkgInfo
 
+[You can download the DebugApp for trying](https://github.com/Romanysoft/working/tree/master/DebugApp/Mac)
+
 **# Developer just need to focus resources in the public directory and the directory Plugins directory plugins section**
 
 1. The **Resources/public ** directory contains basic files.("project.json", "index.html")
