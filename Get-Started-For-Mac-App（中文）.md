@@ -46,3 +46,32 @@
 ![](http://res.cloudinary.com/dfzokzfi5/image/upload/v1425352722/%E5%85%AC%E5%85%B1/inspect.jpg)
 ![](http://res.cloudinary.com/dfzokzfi5/image/upload/v1425352723/%E5%85%AC%E5%85%B1/debug1.jpg)
 ![](http://res.cloudinary.com/dfzokzfi5/image/upload/v1425352724/%E5%85%AC%E5%85%B1/debug2.jpg)
+
+
+##开发
+现在以我们 **MarkdownD.app** 为例，详细说明最简单的App制作
+就像上面我讲的一样，开发者只需要关注两个目录：Resource目录和PlugIns目录
+因为 "MarkdownD.app" 不需要加载基本的插件，就可以处理复杂的逻辑，所以app的内部结构如下图：
+
+![](http://res.cloudinary.com/dfzokzfi5/image/upload/v1425730527/%E5%85%AC%E5%85%B1/MarkdownDAppContent.jpg)
+
+进入 **Resource** 目录，我们只需要关心public目录
+
+![](http://res.cloudinary.com/dfzokzfi5/image/upload/v1425731376/%E5%85%AC%E5%85%B1/MarkdownDAppPublic.jpg)
+
+现在进入 **public** 目录
+
+![](http://res.cloudinary.com/dfzokzfi5/image/upload/v1425731505/%E5%85%AC%E5%85%B1/MarkdownDAppPublicContent.jpg)
+
+我们看到这些内容，这些内容和Windows上我的这个目录内容是完全一致的，如图：
+
+![](http://res.cloudinary.com/dfzokzfi5/image/upload/v1425731774/%E5%85%AC%E5%85%B1/winMarkdownDAppPublicContent.jpg)
+
+而public下的网页，可以直接在浏览器上调试及运行的，例如：我们使用Windows版本Firefox 运行，及调试：如图：
+
+![](http://res.cloudinary.com/dfzokzfi5/image/upload/v1425731966/%E5%85%AC%E5%85%B1/winFirefoxDebug.jpg)
+
+![](http://res.cloudinary.com/dfzokzfi5/image/upload/v1425732058/%E5%85%AC%E5%85%B1/winFirefoxDebug2.jpg)
+
+
+不知道，大家看到此后，有和感想？
