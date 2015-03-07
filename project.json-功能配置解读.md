@@ -79,6 +79,8 @@
 1. "reviewURL":评价链接
 1. "FAQURL":FAQ链接
 1. "BuyURL":购买链接
+
+---
 (其他内置部分处理，暂不公开)
 
 ##### "AppExInfo" -- menuHideList （系统菜单显示隐藏控制）及  menuTitleList (系统菜单标题处理)
