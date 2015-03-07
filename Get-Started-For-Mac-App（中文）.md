@@ -5,7 +5,7 @@
 建议阅读的流程：
 
 1. 本文档
-1. project.json 功能配置解读
+1. [project.json 功能配置解读](https://github.com/Romanysoft/working/wiki/project.json-%E5%8A%9F%E8%83%BD%E9%85%8D%E7%BD%AE%E8%A7%A3%E8%AF%BB)
 1. 使用nACommonJS 入门及高级用法(bs.js 和 util.js)
 1. 使用插件（入门）
 1. 使用插件（高级）
