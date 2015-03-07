@@ -6,17 +6,17 @@
 
 1. 本文档
 1. project.json 功能配置解读
-1. 使用nACommonJS(bs.js 和 util.js)
+1. 使用nACommonJS 入门及高级用法(bs.js 和 util.js)
 1. 使用插件（入门）
 1. 使用插件（高级）
 1. 编写扩展插件的方法
 1. 插件extendLoader.bundle 使用说明
 1. 插件plugin.iap.bundle 使用说明
-1. (外部扩展)插件pythonCLI 或 pythonHelper.dylib 使用说明
-1. (外部扩展)插件nodejs 使用说明
-1. (外部扩展)插件ffmpeg 使用说明
-1. (外部扩展)插件gm 使用说明
-1. (外部扩展)插件EasyZip 使用说明
+1. (外部扩展实践) 插件pythonCLI 或 pythonHelper.dylib 使用说明
+1. (外部扩展实践) 插件nodejs 使用说明
+1. (外部扩展实践) 插件ffmpeg 使用说明
+1. (外部扩展实践) 插件gm 使用说明
+1. (外部扩展实践) 插件EasyZip 使用说明
 
 
 ------------
