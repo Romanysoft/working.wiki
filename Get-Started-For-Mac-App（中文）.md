@@ -3,19 +3,19 @@
 #### 前言
 
 建议阅读的流程：
-1. 本文档
-2. project.json 功能配置解读
-3. 使用nACommonJS(bs.js 和 util.js)
-4. 使用插件（入门）
-5. 使用插件（高级）
-6. 编写扩展插件的方法
-7. 插件extendLoader.bundle 使用说明
-8. 插件plugin.iap.bundle 使用说明
-9. (外部扩展)插件pythonCLI 或 pythonHelper.dylib 使用说明
-10. (外部扩展)插件nodejs 使用说明
-11. (外部扩展)插件ffmpeg 使用说明
-12. (外部扩展)插件gm 使用说明
-13. (外部扩展)插件EasyZip 使用说明
+1. 1. 本文档
+2. 2. project.json 功能配置解读
+3. 3. 使用nACommonJS(bs.js 和 util.js)
+4. 4. 使用插件（入门）
+5. 5. 使用插件（高级）
+6. 6. 编写扩展插件的方法
+7. 7. 插件extendLoader.bundle 使用说明
+8. 8. 插件plugin.iap.bundle 使用说明
+9. 9. (外部扩展)插件pythonCLI 或 pythonHelper.dylib 使用说明
+10. 10. (外部扩展)插件nodejs 使用说明
+11. 11. (外部扩展)插件ffmpeg 使用说明
+12. 12. (外部扩展)插件gm 使用说明
+13. 13. (外部扩展)插件EasyZip 使用说明
 
 
 ------------
