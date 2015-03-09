@@ -1,9 +1,11 @@
-1. [jQueryMobile](http://jquerymobile.com/)
+
 1. [图表库ECharts](http://echarts.baidu.com/)
 1. [全新 3D 可视化库 ECharts-X](https://github.com/ecomfe/echarts-x)
 1. [游戏Cocos2d](http://www.cocos2d-js.org/)
-1. [界面开发Sencha Touch](http://www.sencha.com/products/touch/)
 1. [强大的界面组件库Kendo UI](http://www.telerik.com/kendo-ui)
+1. [界面开发Sencha Touch](http://www.sencha.com/products/touch/)
+1. [jQuery UI](http://jqueryui.com/)
+1. [jQueryMobile](http://jquerymobile.com/)
 1. [前端界面开发框架 Semantic UI](http://semantic-ui.com/)
 1. [CSS预处理器 Less.js](http://lesscss.org)
 1. [HTML5 跨屏前端框架 Amaze UI](http://git.oschina.net/amazeui/amazeui)
