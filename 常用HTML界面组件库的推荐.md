@@ -251,3 +251,4 @@
 1. [国产跨屏响应式前端框架 拼图 Pintuer](http://git.oschina.net/pintuer/pintuer)
 1. [loadCSS 是一个简单的 JavaScript 方法，用来实现异步的 CSS 加载](https://github.com/filamentgroup/loadCSS)
 1. [jQuery插件 crossfade.js](https://github.com/mikefowler/crossfade.js)
+1. [H5游戏引擎 白鹭引擎](http://www.egret-labs.org/)
