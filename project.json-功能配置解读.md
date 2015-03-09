@@ -3,6 +3,8 @@
 最重要的App启动入口配置，涉及到权限，菜单，窗体样式，任务，特殊功能等.
 
 ######**一般情况下，合作开发者只需要关心minSize、size、maxsize的问题**
+
+[(参考)Mac主流显示分辨率](https://github.com/Romanysoft/working/wiki/Mac%E4%B8%BB%E6%B5%81%E6%98%BE%E7%A4%BA%E5%88%86%E8%BE%A8%E7%8E%87)
 ---
 
 简单示例：
