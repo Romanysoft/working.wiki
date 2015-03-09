@@ -19,7 +19,7 @@
 1. (外部扩展实践) 插件EasyZip 使用说明
 1. [(国际化-多语言) 引擎内置](https://github.com/Romanysoft/working/wiki/(%E5%9B%BD%E9%99%85%E5%8C%96-%E5%A4%9A%E8%AF%AD%E8%A8%80)-%E5%BC%95%E6%93%8E%E5%86%85%E7%BD%AE)
 1. (国际化-多语言) 自定义产品的国际化
-1. (参考)Mac主流显示分辨率
+1. [(参考)Mac主流显示分辨率](https://github.com/Romanysoft/working/wiki/Mac%E4%B8%BB%E6%B5%81%E6%98%BE%E7%A4%BA%E5%88%86%E8%BE%A8%E7%8E%87)
 
 
 ------------
