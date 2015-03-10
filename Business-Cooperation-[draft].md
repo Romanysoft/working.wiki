@@ -52,6 +52,7 @@
 
 现在统一按照现汇买入价来计算。 （因为大部分国内银行是按照这个价格来结售汇的）
 
+
 ![](http://res.cloudinary.com/dfzokzfi5/image/upload/v1425986755/%E5%85%AC%E5%85%B1/fax.jpg)
 
 
