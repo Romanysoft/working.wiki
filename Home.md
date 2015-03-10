@@ -25,10 +25,12 @@
 - 5款 - 50款产品范围内的，收入分配比例：开发者占50%，我们占50%
 - 50款以上的，收入分配比例：开发者占55%，我们占45%
 
+** **
+
 
 备注：
-
-[制作Mac OS App 入门教程](https://github.com/Romanysoft/working/wiki/Get-Started-For-Mac-App%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89)
+[快速制作Mac OS App 入门教程](https://github.com/Romanysoft/working/wiki/Get-Started-For-Mac-App%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89)
+[Romanysoft LAB](http://www.romanysoft.com)
 
 
 
