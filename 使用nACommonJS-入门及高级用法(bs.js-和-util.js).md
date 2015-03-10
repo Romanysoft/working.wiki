@@ -3,7 +3,7 @@
 
 nACommonJS 的建立是为了方便开发者更好地与底层引擎交互（底层本地化引擎提供javascript形式的API供开发者使用）. 核心部分全部封装到了bs.js 文件中，util.js 更多的是帮助、配置工具。（这两个js唯一依赖的jquery.js, jquery.js 影响力还是蛮大的，我们建议你一直使用）
 
-同步更新的bs.js 和 utils.js 可以通过 
+同步更新的bs.js 和 utils.js 可以通过
 ```javascript
 https://github.com/Romanysoft/working/tree/master/DebugApp/Mac/Public/nACommonJS
 ```
@@ -133,3 +133,11 @@ window.BS.b$ 是访问前缀，简称b$
 
 ---
 #**bs.js 及 util.js 开发者完全可以自己再重新组织编写自己的调用底层本地引擎的API **
+
+
+
+---
+
+####示例说明
+
+1. [系统菜单与javascript的绑定](https://github.com/Romanysoft/working/wiki/%E7%B3%BB%E7%BB%9F%E8%8F%9C%E5%8D%95%E4%B8%8Ejavascript%E7%9A%84%E7%BB%91%E5%AE%9A)
