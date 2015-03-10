@@ -46,7 +46,7 @@
 **UI (用户界面)**
 构建用户界面, 使用的HTML。 （HTML5 是一个非常了不起的技术）可以是最简单的单个HTML文件也可以是目录结构的，包含javascript、css脚本的文件，而且是完全兼容网站、网页前端开发。因此，开发者可以在常用的浏览器上进行设计和调试用户及其逻辑。（不局限于Mac平台，开发者可以在Windows、linux平台使用如chrome，firefox 浏览器进行开发，调试）
 
-
+> 
 **如果你是一个Web开发人员，我向你表示祝贺，制作App，对于你没有其他门槛了。**
 
 
@@ -102,5 +102,5 @@
 
 ![](http://res.cloudinary.com/dfzokzfi5/image/upload/v1425732058/%E5%85%AC%E5%85%B1/winFirefoxDebug2.jpg)
 
-
+> 
 不知道，大家看到此后，有和感想？
