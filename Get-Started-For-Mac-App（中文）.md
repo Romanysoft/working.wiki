@@ -91,9 +91,9 @@
 1. [project.json 功能配置解读](https://github.com/Romanysoft/working/wiki/project.json-%E5%8A%9F%E8%83%BD%E9%85%8D%E7%BD%AE%E8%A7%A3%E8%AF%BB)
 1. [使用nACommonJS 入门及高级用法(bs.js 和 util.js)](https://github.com/Romanysoft/working/wiki/%E4%BD%BF%E7%94%A8nACommonJS-%E5%85%A5%E9%97%A8%E5%8F%8A%E9%AB%98%E7%BA%A7%E7%94%A8%E6%B3%95(bs.js-%E5%92%8C-util.js))
 1. [常用HTML界面组件库的推荐](https://github.com/Romanysoft/working/wiki/%E5%B8%B8%E7%94%A8HTML%E7%95%8C%E9%9D%A2%E7%BB%84%E4%BB%B6%E5%BA%93%E7%9A%84%E6%8E%A8%E8%8D%90)
-1. [使用插件（入门）](https://github.com/Romanysoft/working/wiki/%E4%BD%BF%E7%94%A8%E6%8F%92%E4%BB%B6%EF%BC%88%E5%85%A5%E9%97%A8%EF%BC%89)
-1. 使用插件（高级）
-1. 编写扩展插件的方法
+1. [使用插件（入门）](使用插件（入门）)
+1. [使用插件（高级）](使用插件（高级）)
+1. [编写扩展插件的方法](编写扩展插件的方法)
 1. 插件extendLoader.bundle 使用说明
 1. 插件plugin.iap.bundle 使用说明
 1. (外部扩展实践) 插件pythonCLI 或 pythonHelper.dylib 使用说明
