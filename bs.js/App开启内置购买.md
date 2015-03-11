@@ -113,7 +113,7 @@ Step2：注册开启IAP的回调处理
 		});
 
 ```
-> 在bs.js 中BS.b$.IAP.enableIAP 的处理很是如下：
+> 在bs.js 中BS.b$.IAP.enableIAP 的处理方式如下：
 
 ```javascript
         b$.pIAPPlugin = {
