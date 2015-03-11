@@ -252,3 +252,4 @@
 1. [loadCSS 是一个简单的 JavaScript 方法，用来实现异步的 CSS 加载](https://github.com/filamentgroup/loadCSS)
 1. [jQuery插件 crossfade.js](https://github.com/mikefowler/crossfade.js)
 1. [H5游戏引擎 白鹭引擎](http://www.egret-labs.org/)
+1. [舒适的全屏式的弹窗jQuery插件 – animatedModal.js](http://joaopereirawd.github.io/animatedModal.js/)
