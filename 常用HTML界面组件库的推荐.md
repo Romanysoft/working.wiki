@@ -253,3 +253,5 @@
 1. [jQuery插件 crossfade.js](https://github.com/mikefowler/crossfade.js)
 1. [H5游戏引擎 白鹭引擎](http://www.egret-labs.org/)
 1. [舒适的全屏式的弹窗jQuery插件 – animatedModal.js](http://joaopereirawd.github.io/animatedModal.js/)
+1. [Draggabilly – 轻松实现拖放功能（Drag & Drop）](http://draggabilly.desandro.com/)
+1. [Materialize - 响应式 Material Design 框架](http://materializecss.com/)
