@@ -61,6 +61,8 @@
 ##### "AppExInfo"
 1. "enableHttpServer":是否开启HttpServer
 1. "onlyBuildInServer":是否使用内置的HttpServer服务器
+1. "startPage":指定启动url。可以使用带环境变量${BUNDEL_RESOURCE}的格式。如："http://www.baidu.com:%hu" (备注，也就说你指定本地url，也可以使用网络url)
+1. "serverPort":指定HttpServer 所有使用的端口：如: 8080 (一般都是特定App分配的服务器端口)
 1. "enableNativeRate":是否开启本地提醒评价及技术支持引导
 1. "autoOffset" :窗体的位置及大小偏移设置，是否采用自动处理机制
 1. "minSize":App应用程序窗体最小尺寸(宽度,高度)
