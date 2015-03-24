@@ -261,3 +261,5 @@
 1. [AngularJS web 应用骨架 AngularJS Seed](http://www.oschina.net/p/angularjs-seed)
 1. [JavaScript 客户端框架 Aurelia](http://www.oschina.net/p/aurelia)
 1. [本地存储 APIs store](http://www.oschina.net/p/store)
+1. [XLSX.js 是一个用来转换 BASE64 编码的 XLSX 文件数据为 JavaScript 对象，也支持 JavaScript 对象到 XLSX 数据的转换。](http://www.oschina.net/p/xlsx-js)
+1. []
