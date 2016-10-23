@@ -65,7 +65,7 @@ RMB: 人民币（元）
 **第七、我们提倡开放的合作精神，因此，我们建立了具有核心功能的 《Romanysoft 合作开发（中国区）》系统。**
 
 在线：
-[https://romanysoft.github.io/devhelper/zh-CN/dev-app](https://romanysoft.github.io/devhelper/zh-CN/dev-app)
+[Romanysoft 合作开发（中国区）在线管理](https://romanysoft.github.io/devhelper/zh-CN/dev-app)
 
 ```javascript
 
