@@ -167,3 +167,66 @@
 1. [Flatdoc 使用Markdown文件创建的页面自动渲染](https://github.com/rstacruz/flatdoc) http://ricostacruz.com/flatdoc/
 1. [rscss 方便智能的CSS组件](https://github.com/rstacruz/rscss) http://rscss.io/
 1. [Backbone Patterns, 使用Backbone.js 构建App](https://github.com/rstacruz/backbone-patterns)
+1. [JavaScript 语音命令库 VoixJS](https://github.com/pazguille/voix)
+1. [React 数据驱动 JavaScript 框架 Relay](https://github.com/facebook/relay)
+1. [事件订阅发布 JavaScript 库 onfire.js](https://github.com/hustcc/onfire.js)
+1. [JavaScript 提示框插件 Opentip](https://github.com/enyo/opentip)
+1. [JavaScript 编译器 Babel](https://github.com/babel/babel)
+1. [JavaScript 音频操作库 Blip](https://github.com/jshanley/blip)
+1. [JavaScript 超轻量级框架 Nuclear](https://github.com/AlloyTeam/Nuclear)
+1. [JavaScript实现的Git项目 JS-Git](https://github.com/creationix/js-git)
+1. [网站实时协作JavaScript库 TogetherJS](https://github.com/mozilla/togetherjs)
+1. [用 JavaScript 编写 PG 函数 Plv8js](https://github.com/plv8/plv8)
+1. [纯javascript模板引擎 dotpl-js]()
+1. [物联网 JavaScript 引擎 JerryScript](https://github.com/jerryscript-project/jerryscript)
+1. [JavaScript/TypeScript 测试框架 MoqJS](https://github.com/slavik57/moqjs)
+1. [Javascript 编译器 Traceur](https://github.com/google/traceur-compiler)
+1. [JavaScript 的 HTML 解析器 jsdom](https://github.com/tmpvar/jsdom)
+1. [JavaScript数据库 Taffy DB](http://www.taffydb.com/)
+1. [JavaScript 数据库 ForerunnerDB](https://github.com/Irrelon/ForerunnerDB)
+1. [JavaScript 动画和游戏库 JavaScript Collie](http://jindo.dev.naver.com/collie)
+1. [移动的 JavaScript UI 库 App.js](https://github.com/kikinteractive/app)
+1. [JavaScript 数据库 LokiJS](https://github.com/techfort/LokiJS)
+1. [国际化和本地化 JavaScript 库 Globalize](https://github.com/globalizejs/globalize)
+1. [C# 转成 JavaScript 编译器 Netjs](https://github.com/praeclarum/Netjs)
+1. [javascript图表库 Epoch](https://github.com/epochjs/epoch)
+1. [JavaScript 图表库 ACharts](https://github.com/acharts/acharts)
+1. [JavaScript交互式图表工具包 JointJS](https://github.com/DavidDurman/joint)
+1. [JavaScript 用户界面库 Inferno](https://github.com/trueadm/inferno)
+1. [JavaScript 可视化库 MetricsGraphics.js](https://github.com/mozilla/metrics-graphics)
+1. [JavaScript 静态类型检查 Flow.Flow 是 Facebook 出品的一个用于 JavaScript 代码的静态类型检查工具。用于找出 JavaScript 代码中的类型错误。Flow 采用 OCaml 语言开发。](https://github.com/facebook/flow)
+1. [JavaScript语法着色库 SyntaxHighlighter](https://github.com/syntaxhighlighter/syntaxhighlighter)
+1. [JavaScript Shortcuts Library 是个令人印象深刻，而且又容易使用的 JavaScript 快捷键库，可以处理各种键盘事件。](https://github.com/stepanvr/js-shortcuts)
+1. [Javascript实现JH Hash函数，SHA3入围算法来实现加密级别](https://thlg.nl/p/?p=909e18539366b53579cceadbe42d229d)
+1. [JavaScript二进制绑定 JBB](https://github.com/wavesoft/jbb)
+1. [把 Groovy 代码转换成 JavaScript Grooscript](https://github.com/chiquitinxx/grooscript)
+1. [JavaScript 框架 LMLJS,LMLJS 是一款可爱滴 JavaScript 框架，为更少的等待而生！ 内置 Deferred 对象，实现网页图片可视区域加载，异步加载 Js 等静态资源，异步加载 HTML 中 Iframe，异步加载 CSS 样式中图片，让网页以最快的速度 onLoad，让用户在最短的时间内看到网页内容，遵循 MIT 开源协议。](https://github.com/leiminglin/LMLJS)
+1. [JavaScript框架 Ember.js](http://emberjs.com/)
+1. [JavaScript框架 Durandal](http://durandaljs.com/)
+1. [JavaScript库 Grade, Grade 是一个 JavaScript 库，作用是从图像中提取前2个主要颜色产生互补的渐变](https://github.com/benhowdle89/grade)
+1. [JavaScript 库 Triangloid,Triangloid 是 JavaScript 库，可以改进图片的像素大小，修改之后可以输出为 SVG，灵感来源于 Trianglify。](https://github.com/asifmallik/triangloid)
+1. [JavaScript 游戏和动画开发包 CreateJS, CreateJS 是一个完整的 JavaScript 游戏和动画开发包，包括：EaselJs, TweenJS, SoundJS, PreloadJS and Zoe](http://createjs.com/)
+1. [JavaScript 数学计算库 Jmat.js](http://lodev.org/jmat/jmat_demo.html)
+1. [JavaScript对象查询库 jLinq](http://github.com/hugoware/jlinq-beta)
+1. [JSCookMenu 是个用来生成横、竖菜单的javascript库，使用简单。](http://jscook.yuanheng.org/JSCookMenu/index.html)
+1. [JavaScript 线路脚本库 WireIt](https://github.com/neyric/wireit)
+1. [轻量级 JavaScript 库 particles.js,用来在网页上创建颗粒效果。](https://github.com/VincentGarreau/particles.js)
+1. [JavaScript 加密库 TweetNaCl.js.TweetNaCl.js 是 TweetNaCl / NaCl 的 JavaScript 移植版本，实现了密钥认证加密、公钥认证加密、哈希和公钥签名，是一个高级的 JavaScript 加密库。](https://tweetnacl.js.org/#/)
+1. [JavaScript 类型检查库 types.js](https://github.com/ChrisAntaki/typesjs)
+1. [JavaScript布局库 Packery](https://github.com/metafizzy/packery)
+1. [JavaScript 的 UI 库 Knockout.js.Knockout 是个JavaScript library，帮助创建丰富的显示和编辑器UI，通过干净的底层数据模型。你可以在任何时候动态更新UI的选择部分。](http://knockoutjs.com/)
+1. [JavaScript 字符统计 Countable.js](http://radlikewhoa.github.com/Countable/)
+1. [JavaScript 自动完成库 AutoJS](http://atmb4u.github.io/AutoJS/)
+1. [JavaScript工具库 Underscore.js,Underscore.js 是一个实用的JavaScript工具库，提供了类似 Prototype 功能的编程支持，但没有对 JavaScript 内置的对象进行扩展。](http://underscorejs.org/)
+1. [使用 JavaScript 编写 CSS Descartes.Descartes 可以让你用 JavaScript 来编写网页的 CSS 样式。使用对象文字和 JavaScript 来计算网页元素的层叠以及内建样式。其速度非常的快。](https://github.com/jonhmchan/descartes)
+1. []()
+
+
+
+
+
+
+
+
+
+
