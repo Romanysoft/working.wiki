@@ -38,12 +38,6 @@
 
 **现在，我们通过代码，来说明如何开启内置购买功能**
 
->在开启之前，public/project.json中
-
-```
-"EnableIAP" : true
-```
-
 Step1: 定义插件唯一标识的数组。
 ```javascript
 //App的唯一标识为com.romanysoft.app.macos.Resolution. (由我们提供)
