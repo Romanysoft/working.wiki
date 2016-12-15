@@ -487,7 +487,8 @@
 1. [JavaScript 自动完成库 AutoJS](http://atmb4u.github.io/AutoJS/)
 1. [JavaScript工具库 Underscore.js,Underscore.js 是一个实用的JavaScript工具库，提供了类似 Prototype 功能的编程支持，但没有对 JavaScript 内置的对象进行扩展。](http://underscorejs.org/)
 1. [使用 JavaScript 编写 CSS Descartes.Descartes 可以让你用 JavaScript 来编写网页的 CSS 样式。使用对象文字和 JavaScript 来计算网页元素的层叠以及内建样式。其速度非常的快。](https://github.com/jonhmchan/descartes)
-1. []()
+1. [JQuery resize插件 如何监听div或其它元素的resize事件](https://github.com/lauer3912/jquery-resize) 
+1. [JavaScript Logger 日志插件](http://www.songho.ca/misc/logger/logger.html)
 
 
 
